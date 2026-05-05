@@ -1,7 +1,7 @@
 package models
 
 type Student struct {
-	ID   int
+	ID   int ``
 	Name string
 	Age  int
 }
